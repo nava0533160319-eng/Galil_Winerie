@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>יקבי הגליל</title>
+    <link rel="stylesheet" v href="../style.css">
+    <link rel="icon" type="icon" href="../photos/newlogo.png">
+    <style>
+        body {
+            background-color: #544939;
+        }
+
+        footer {
+            margin-top: 7rem;
+        }
+
+        @media (max-width: 768px) {
+
+            footer {
+                margin-top: 16rem;
+            }
+        }
+    </style>
+</head>
+
+<body dir="rtl">
+    <header>
+        <nav>
+            <a href="../index.html" id="logo">
+                <img src="../photos/newlogo.png" alt="Logo" /></a>
+            <ul>
+                <li><a href="../index.html">דף הבית</a></li>
+                <li><a href="products.html"> החנות</a></li>
+                <li><a href="wine.html">תהליך ייצור היין</a></li>
+                <li><a href="membership.html">הצטרפות</a></li>
+                <li><a href="about.html">אודות החברה</a></li>
+            </ul>
+        </nav>
+    </header>
+    <footer>
+        <section id="membership" class="membership">
+            <h2>הצטרפו למועדון הלקוחות שלנו</h2>
+            <form action="#" method="post">
+                <label for="name">שם מלא:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">אימייל:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="phone">מספר טלפון:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <button type="reset">הצטרף</button>
+            </form>
+        </section>
+        <p>&copy; יקבי הגליל</p>
+    </footer>
+</body>
+
+</html>

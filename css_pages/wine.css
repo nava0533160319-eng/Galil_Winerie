@@ -1,0 +1,102 @@
+/* כלליים */
+main {
+    margin-top: 10rem;
+    display: flex;
+    justify-content: center; /* למרכז את התוכן */
+    flex-direction: column;
+    align-items: center; /* למרכז את כל האלמנטים */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #50505049;
+}
+
+header {
+    background-color: #544939;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    color: #6f4f1e;
+    font-size: 4rem;
+    margin: 0;
+    text-align: center;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+p {
+    font-size: 2rem;
+}
+
+/* שלב - עיצוב כל שלב */
+.stage {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 20px 0; /* רווח בין השלבים */
+    width: 80%; /* כל שלב יתפוס 80% רוחב */
+    box-sizing: border-box; /* מבטיח ש-padding וה-border ייכנסו בתוך הרוחב */
+    overflow: hidden; /* למנוע יציאת תוכן מגבולות הריבוע */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* הוספת הצללה לריבועים */
+    display: flex; /* השתמש ב-flexbox */
+    flex-direction: row; /* כיוון ברירת מחדל (שורה) */
+    justify-content: center; /* לאזן את התוכן במרכז */
+    align-items: center; /* ליישר את התמונה והטקסט */
+    padding: 20px; /* הוספת רווח פנימי בתוך כל שלב */
+    max-width: 1200px; /* הגבלת רוחב מקסימלי */
+}
+
+.stage img {
+    width: 40%; /* התמונה תתפוס 40% מהרוחב */
+    height: auto; /* לשמור על פרופורציות */
+    margin-right: 20px; /* רווח בין התמונה לטקסט */
+}
+
+.text {
+    padding: 20px;
+    font-size: 1.1rem;
+    color: #333;
+    text-align: left; /* הטקסט יהיה בצד שמאל */
+    width: 60%; /* הטקסט תופס 60% מהרוחב */
+}
+
+/* עיצוב רספונסיבי */
+@media (max-width: 768px) {
+    .stage {
+        flex-direction: column; /* כאשר המסך קטן יותר, התמונה תהיה מעל לטקסט */
+        width: 100%; /* 100% ברוחב */
+    }
+
+    .stage img {
+        width: 80%; /* התמונה תקטן יותר במובייל */
+        margin: 0 0 20px 0; /* מרווח בין התמונה לטקסט */
+    }
+
+    .text {
+        width: 100%; /* טקסט תופס את כל הרוחב */
+        text-align: center; /* הטקסט יהיה במרכז במובייל */
+    }
+
+    header {
+        padding: 30px 0; /* התאם את הרווח עליון לכותרת */
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+    main{
+        margin-top: 16rem;
+    }
+}
+
+.basis {
+    font-size: 100px;
+    margin-right: 20rem;
+}

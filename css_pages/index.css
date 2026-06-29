@@ -1,0 +1,101 @@
+main{
+    margin-top: 7rem;
+    margin-bottom: 7rem;
+}
+.grid-container {
+    display: flex;
+    flex-wrap: wrap; /* לאפשר לשורות להתקפל */
+    gap: 20px; /* ריווח בין הפריטים */
+    padding: 20px;
+}
+
+.grid-item {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+     display: flex; /* הוסף את זה */
+    flex-direction: column; /* הוסף את זה */
+    align-items: center;
+     flex: 1 1 calc(33.33% - 20px); /* שלוש עמודות עם ריווח */
+    box-sizing: border-box;
+}
+
+.grid-item img {
+    max-width: 100%;
+    border-radius: 8px;
+    width: 300px;
+    height: auto;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #6f4f1e;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #4e3b1f;
+}
+
+h1 {
+    color: #6f4f1e;
+    font-size: 80px;
+    text-align: center;
+}
+p{
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+
+/* רספונסיבי עבור מסכים קטנים יותר */
+@media (max-width: 900px) {
+    .grid-item {
+        flex: 1 1 45%; /* שתי עמודות במקום שלוש */
+        margin: 10px; /* הוספת ריווח בין הפריטים */
+    }
+}
+
+@media (max-width: 600px) {
+    main{
+        margin-top: 16rem;
+    }
+    .grid-item {
+        flex: 1 1 100%; /* עמודה אחת */
+    }
+
+    .grid-item img {
+        width: 100%; /* התמונה תתאים לרוחב */
+    }
+
+    h1 {
+        font-size: 1.5rem; /* גודל טקסט קטן יותר */
+    }
+
+    .button {
+        padding: 8px 10px; /* גודל כפתור קטן יותר */
+    }
+
+    .membership {
+        padding: 1rem; /* הפחתת ריווח בטופס */
+    }
+
+    .membership h2 {
+        font-size: 1.5rem; /* גודל כותרת קטן יותר */
+    }
+
+    .membership input {
+        font-size: 0.9rem; /* גודל טקסט קטן יותר בשדות */
+    }
+
+    footer {
+        text-align: center; /* ממרכז את הטקסט בכותרת התחתונה */
+    }
+}
